@@ -1,0 +1,2 @@
+Software engineering is the systematic application of engineering principles, methods, and tools to the development and maintenance of software systems.
+Software engineering is how you turn a few lines of code that work on your laptop into a system that real people can depend on every day.
